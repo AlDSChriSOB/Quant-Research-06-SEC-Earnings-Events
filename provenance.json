@@ -1,0 +1,38 @@
+{
+  "aapl": {
+    "source": "https://data.sec.gov/submissions/CIK0000320193.json",
+    "sha256": "95b0bef148eafeb55d8fc01177b707965164736430543ffe76386822d39c949f"
+  },
+  "amzn": {
+    "source": "https://data.sec.gov/submissions/CIK0001018724.json",
+    "sha256": "4a8fbddc2ba1e16e8b198eceaae63778156b13739d1490d9060190c54d62889a"
+  },
+  "msft": {
+    "source": "https://data.sec.gov/submissions/CIK0000789019.json",
+    "sha256": "ea3a0f282a4238dae9b13a6edcfe43728876e9493dd419583232139ec6dd53aa"
+  },
+  "ibm": {
+    "source": "https://data.sec.gov/submissions/CIK0000051143.json",
+    "sha256": "907ec3ea2e8ddf2e7e29dc6057a9169eae8391b165b4914e71b434711246f1c2"
+  },
+  "q-AAPL": {
+    "source": "https://api.nasdaq.com/api/quote/AAPL/historical?assetclass=stocks&fromdate=2019-01-01&todate=2025-12-31&limit=2000",
+    "sha256": "a901a4e5a0e43018c4f24bd53df1b2dbbe1ef2204f3efe08e4c2f9de5af276ad"
+  },
+  "q-AMZN": {
+    "source": "https://api.nasdaq.com/api/quote/AMZN/historical?assetclass=stocks&fromdate=2019-01-01&todate=2025-12-31&limit=2000",
+    "sha256": "14ba715856ea243e65cc09c0ae3accd3d0666407b3ab73c54757791525d09507"
+  },
+  "q-MSFT": {
+    "source": "https://api.nasdaq.com/api/quote/MSFT/historical?assetclass=stocks&fromdate=2019-01-01&todate=2025-12-31&limit=2000",
+    "sha256": "35c265023521b8bd0cca0537027aac5abe3292d9eb504d178e6c0163e9735272"
+  },
+  "q-IBM": {
+    "source": "https://api.nasdaq.com/api/quote/IBM/historical?assetclass=stocks&fromdate=2019-01-01&todate=2025-12-31&limit=2000",
+    "sha256": "d6e060411b49883e109871e5ac3a3cfc13da88ff81799511df885bfc79431b4e"
+  },
+  "q-SPY": {
+    "source": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2019-01-01&todate=2025-12-31&limit=2000",
+    "sha256": "009e1b013abb15ad40263bbf6ac981e27b0c9a023d62da062ab40b0a610db8c8"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "all": {
+    "events": 81,
+    "median_abs_first_response_bp": 441.8,
+    "mean_first_abs_minus_placebo_bp": 373.17,
+    "later_same_sign_share": 0.5926
+  },
+  "early_2021_to_2023": {
+    "events": 49,
+    "median_abs_first_response_bp": 441.8,
+    "mean_first_abs_minus_placebo_bp": 372.76,
+    "later_same_sign_share": 0.6327
+  },
+  "later_2024_to_2025": {
+    "events": 32,
+    "median_abs_first_response_bp": 442.07,
+    "mean_first_abs_minus_placebo_bp": 373.79,
+    "later_same_sign_share": 0.5312
+  },
+  "quarter_clusters": 20,
+  "abs_response_minus_placebo_interval_95_bp": [
+    327.58,
+    420.47
+  ],
+  "excluded": {}
+}
